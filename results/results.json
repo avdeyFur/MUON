@@ -1,0 +1,295 @@
+{
+  "certificate": {
+    "max_bernstein": 1.202484628423055,
+    "min_bernstein_after_2_3": 0.6816122057596843,
+    "witness_A": [
+      0.696554026833498,
+      0.696554026833504
+    ],
+    "witness_B": [
+      1.19925163532059,
+      1.199251635320604
+    ],
+    "witness_R": [
+      2.724866973047645e-05,
+      2.7248669730477572e-05
+    ],
+    "global_lower": 1.7777777777777777e-05,
+    "polar_bound": 6.666222251849876e-05
+  },
+  "E1": {
+    "count": 144,
+    "polar_wins": 34,
+    "gd_wins": 101,
+    "ties": 9,
+    "max_direction": 0.2910182760294618,
+    "max_spectrum": 0.9650808579452186,
+    "min_polar": 0.03491914205478145
+  },
+  "E2": [
+    {
+      "kind": "quintic",
+      "k": 1,
+      "epsilon": 0.1,
+      "value": 0.0010313638612332548,
+      "scaled": 0.34445000000000003
+    },
+    {
+      "kind": "quintic",
+      "k": 3,
+      "epsilon": 0.02996125493869982,
+      "value": 8.938002271926598e-05,
+      "scaled": 1.2244429845327893
+    },
+    {
+      "kind": "quintic",
+      "k": 5,
+      "epsilon": 0.0038909889728035362,
+      "value": 2.724842407992741e-05,
+      "scaled": 1.8866482862807334
+    },
+    {
+      "kind": "quintic",
+      "k": 7,
+      "epsilon": 0.00034496894458996025,
+      "value": 2.4841108003532026e-05,
+      "scaled": 1.9845558415415896
+    },
+    {
+      "kind": "quintic",
+      "k": 9,
+      "epsilon": 2.9197119004229836e-05,
+      "value": 2.201687865509159e-05,
+      "scaled": 1.9928550054225131
+    },
+    {
+      "kind": "cubic",
+      "k": 1,
+      "epsilon": 0.1,
+      "value": 0.004938588845862084,
+      "scaled": 0.15000000000000002
+    },
+    {
+      "kind": "cubic",
+      "k": 3,
+      "epsilon": 0.1,
+      "value": 0.001505615571744911,
+      "scaled": 0.3375
+    },
+    {
+      "kind": "cubic",
+      "k": 5,
+      "epsilon": 0.08638930895260656,
+      "value": 0.0006271513233723213,
+      "scaled": 0.656018814858856
+    },
+    {
+      "kind": "cubic",
+      "k": 7,
+      "epsilon": 0.054420183268379205,
+      "value": 0.0003109333094104844,
+      "scaled": 0.9298198500620728
+    },
+    {
+      "kind": "cubic",
+      "k": 9,
+      "epsilon": 0.03218844524111849,
+      "value": 0.0001765620347458802,
+      "scaled": 1.2374319681268267
+    }
+  ],
+  "E3": [
+    {
+      "case": "aligned",
+      "method": "GD",
+      "steps": 118,
+      "first_progress": 0.9274711269901441,
+      "last_loss": 9.81861252803428e-07,
+      "hit": true
+    },
+    {
+      "case": "aligned",
+      "method": "polar",
+      "steps": 216,
+      "first_progress": 0.8483708274603096,
+      "last_loss": 9.922043071114103e-07,
+      "hit": true
+    },
+    {
+      "case": "aligned",
+      "method": "NS5",
+      "steps": 182,
+      "first_progress": 0.8124278674901086,
+      "last_loss": 9.554058619472926e-07,
+      "hit": true
+    },
+    {
+      "case": "aligned",
+      "method": "power0.5",
+      "steps": 25,
+      "first_progress": 0.996347331399947,
+      "last_loss": 9.83154165150274e-07,
+      "hit": true
+    },
+    {
+      "case": "aligned",
+      "method": "OSN",
+      "steps": 1,
+      "first_progress": 1.0,
+      "last_loss": 1.750967365116366e-32,
+      "hit": true
+    },
+    {
+      "case": "aligned",
+      "method": "Newton",
+      "steps": 1,
+      "first_progress": 1.0,
+      "last_loss": 0.0,
+      "hit": true
+    },
+    {
+      "case": "aligned",
+      "method": "Nesterov",
+      "steps": 55,
+      "first_progress": 0.9195808310954569,
+      "last_loss": 9.204144595508923e-07,
+      "hit": true
+    },
+    {
+      "case": "aligned",
+      "method": "CG",
+      "steps": 10,
+      "first_progress": 0.9274711269901441,
+      "last_loss": 7.973494898448803e-07,
+      "hit": true
+    },
+    {
+      "case": "worst",
+      "method": "GD",
+      "steps": 9,
+      "first_progress": 0.8146041801069559,
+      "last_loss": 2.587613696204885e-07,
+      "hit": true
+    },
+    {
+      "case": "worst",
+      "method": "polar",
+      "steps": 10000,
+      "first_progress": 7.468982030378601e-05,
+      "last_loss": 0.06949679124875059,
+      "hit": false
+    },
+    {
+      "case": "worst",
+      "method": "NS5",
+      "steps": 10000,
+      "first_progress": 2.724865775338703e-05,
+      "last_loss": 0.1618708900181268,
+      "hit": false
+    },
+    {
+      "case": "worst",
+      "method": "power0.5",
+      "steps": 8498,
+      "first_progress": 0.01692974394307767,
+      "last_loss": 9.988983716611319e-07,
+      "hit": true
+    },
+    {
+      "case": "worst",
+      "method": "OSN",
+      "steps": 1,
+      "first_progress": 1.0,
+      "last_loss": 0.0,
+      "hit": true
+    },
+    {
+      "case": "worst",
+      "method": "Newton",
+      "steps": 1,
+      "first_progress": 1.0,
+      "last_loss": 0.0,
+      "hit": true
+    },
+    {
+      "case": "worst",
+      "method": "Nesterov",
+      "steps": 287,
+      "first_progress": 0.001999227693876171,
+      "last_loss": 9.911388244138382e-07,
+      "hit": true
+    },
+    {
+      "case": "worst",
+      "method": "CG",
+      "steps": 2,
+      "first_progress": 0.8146041801069559,
+      "last_loss": 6.189401250252163e-33,
+      "hit": true
+    },
+    {
+      "case": "random",
+      "method": "GD",
+      "steps": 1470,
+      "first_progress": 0.7821326973945024,
+      "last_loss": 9.989348908463613e-07,
+      "hit": true
+    },
+    {
+      "case": "random",
+      "method": "polar",
+      "steps": 10000,
+      "first_progress": 0.3624799221723919,
+      "last_loss": 1.231875735015188e-06,
+      "hit": false
+    },
+    {
+      "case": "random",
+      "method": "NS5",
+      "steps": 10000,
+      "first_progress": 0.3507205728001225,
+      "last_loss": 4.441572386492983e-06,
+      "hit": false
+    },
+    {
+      "case": "random",
+      "method": "power0.5",
+      "steps": 1904,
+      "first_progress": 0.722705397652388,
+      "last_loss": 9.994599876217742e-07,
+      "hit": true
+    },
+    {
+      "case": "random",
+      "method": "OSN",
+      "steps": 556,
+      "first_progress": 0.7881596062618934,
+      "last_loss": 9.91636257875726e-07,
+      "hit": true
+    },
+    {
+      "case": "random",
+      "method": "Newton",
+      "steps": 1,
+      "first_progress": 1.0,
+      "last_loss": 0.0,
+      "hit": true
+    },
+    {
+      "case": "random",
+      "method": "Nesterov",
+      "steps": 145,
+      "first_progress": 0.687165558603243,
+      "last_loss": 9.619689768851403e-07,
+      "hit": true
+    },
+    {
+      "case": "random",
+      "method": "CG",
+      "steps": 49,
+      "first_progress": 0.7821326973945024,
+      "last_loss": 9.203573408098699e-07,
+      "hit": true
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+* text=auto
+*.md text eol=lf
+*.py text eol=lf
+*.lean text eol=lf
+*.png binary
+
+# Keep the published run byte-for-byte across platforms.
+results/tables/*.csv -text
+results/results.json -text
+results/run.log -text
